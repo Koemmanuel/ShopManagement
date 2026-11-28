@@ -2,7 +2,7 @@
 
 Application de bureau JavaFX pour la gestion d'une boutique : produits, stock, ventes, utilisateurs et historique.
 
-**Auteur :** Étudiante à l'École Polytechnique de Lomé (EPL)
+**Auteur :** Étudiants à l'École Polytechnique de Lomé (EPL)
 **Package racine :** `tg.univlome.epl.gestionboutique`
 
 ---
